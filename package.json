@@ -1,0 +1,5 @@
+{
+  "name": "gagip",
+  "version": "0.1.0",
+  "description": "gagip - flow style for YAML documents, in TypeScript"
+}
